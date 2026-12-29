@@ -1,3 +1,8 @@
+// Package async adapts Go methods for execution by a background job processor.
+// [Executor.Register] binds a receiver to a method and returns a handler.
+// [Executor.Prepare] encodes the method arguments as JSON and returns the
+// registered job name. The application queues that pair and dispatches the
+// payload to the handler with the worker's context.
 package async
 
 import (
